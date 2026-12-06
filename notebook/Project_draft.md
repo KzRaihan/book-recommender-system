@@ -1,13 +1,17 @@
-## End-To-End Recommender System
+# End-To-End Recommender System
 
-### Project Overview
+## Project Overview
 The End-to-End Recommender System is a Machine Learning-based application designed to recommend books to users based on collaborative filtering. The project encompasses a complete MLOps pipeline, including data ingestion, validation, transformation, model training, and a web-based user interface for interaction.
 
+---
 
-### Project Structure
+## Project Structure
 The project is structured as a Python package books_recommender which contains the core logic, separated into various component to ensure modularity and maintainability.
 
-#### Key Directories and Files
+---
+
+
+### Key Directories and Files
 * book-recommender-system/:The main package containing source code.
     * components/: Handles the stages of the ML Pipeline
             
@@ -30,7 +34,10 @@ The project is structured as a Python package books_recommender which contains t
 
     * requirements.txt: List python dependencies.
 
-### Architecture & Workflow
+---
+
+
+## Architecture & Workflow
 The system follows a typical Machine Learning Pipeline architecture:
 
 **1. Data Ingestion:** Raw data is acquired and prepared for processing.
@@ -43,8 +50,9 @@ The system follows a typical Machine Learning Pipeline architecture:
 
 **5. Inference:** The app.py uses the trained artifacts (model, pivot tables) to generate recommendations.
 
+---
 
-### Tech Stack
+## Tech Stack
 * Language: Python 3.11+
 * Web Framework: Streamlit
 * Machine Learning: Scikit-Learn(NearestNeighbor)
@@ -53,7 +61,10 @@ The system follows a typical Machine Learning Pipeline architecture:
 * MLOPs: Modular pipeline design, logging, Exception Handling
 
 
-### Features
+---
+
+## Features
+
 **Book Recommendations:** Users can select a book and receive recommendations for similar books.
 
 **Visual Interface:** Displays book covers and titles for recommendations using Streamlit.
@@ -61,3 +72,7 @@ The system follows a typical Machine Learning Pipeline architecture:
 **Training Pipeline:** Capability to re-train the model via the UI or command line.
 
 **Dockerized:** Ready for deployment on cloud platforms like AWS.
+
+
+---
+
